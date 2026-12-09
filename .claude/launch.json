@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend-opus",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "frontend", "start"],
+      "env": { "PORT": "3001", "BROWSER": "none" },
+      "port": 3001
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+ "food-doka-splash": {
+  "kind": "photo",
+  "w": 2803,
+  "h": 2803,
+  "color": "#4c4038"
+ },
+ "food-milk-splash": {
+  "kind": "photo",
+  "w": 4226,
+  "h": 4226,
+  "color": "#797068"
+ },
+ "food-carmel-drip": {
+  "kind": "photo",
+  "w": 4480,
+  "h": 6720,
+  "color": "#d39b54"
+ },
+ "food-flour": {
+  "kind": "photo",
+  "w": 2876,
+  "h": 2876,
+  "color": "#553f32"
+ },
+ "food-flying-bread": {
+  "kind": "photo",
+  "w": 3286,
+  "h": 3286,
+  "color": "#251f1f"
+ },
+ "food-chemex": {
+  "kind": "photo",
+  "w": 2678,
+  "h": 2678,
+  "color": "#4d403d"
+ },
+ "food-pink-cake": {
+  "kind": "photo",
+  "w": 3648,
+  "h": 5472,
+  "color": "#f08dab"
+ },
+ "food-summer-cake": {
+  "kind": "photo",
+  "w": 5472,
+  "h": 3648,
+  "color": "#cdd7c6"
+ },
+ "food-crepe": {
+  "kind": "photo",
+  "w": 1792,
+  "h": 1195,
+  "color": "#433831"
+ },
+ "food-carmel-flatlay": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#d4a162"
+ },
+ "food-rustic-bread": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#483d3b"
+ },
+ "food-mini-tarts": {
+  "kind": "photo",
+  "w": 6635,
+  "h": 6635,
+  "color": "#ddd4d1"
+ },
+ "food-choc-xo": {
+  "kind": "photo",
+  "w": 1280,
+  "h": 853,
+  "color": "#ddd9d5"
+ },
+ "food-petit-arc": {
+  "kind": "photo",
+  "w": 4480,
+  "h": 4480,
+  "color": "#e9e7e8"
+ },
+ "food-dessert-tower": {
+  "kind": "photo",
+  "w": 4480,
+  "h": 6720,
+  "color": "#e8e1dc"
+ },
+ "food-mint-tea": {
+  "kind": "photo",
+  "w": 720,
+  "h": 720,
+  "color": "#9c8f80"
+ },
+ "food-pour-over": {
+  "kind": "photo",
+  "w": 3024,
+  "h": 4032,
+  "color": "#70717c"
+ },
+ "food-ras-opening": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#8c927c",
+  "dur": 64.0,
+  "flips": 3
+ },
+ "food-cafe-morning": {
+  "kind": "video",
+  "w": 2160,
+  "h": 3840,
+  "color": "#897361",
+  "dur": 13.8,
+  "flips": 3
+ },
+ "food-bogota": {
+  "kind": "video",
+  "w": 1080,
+  "h": 1920,
+  "color": "#a2998e",
+  "dur": 15.1,
+  "flips": 3
+ },
+ "food-keeta": {
+  "kind": "video",
+  "w": 576,
+  "h": 1024,
+  "color": "#86625a",
+  "dur": 30.4,
+  "flips": 3
+ },
+ "prod-ladun-box": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#c6c5c2"
+ },
+ "prod-tejan-oud": {
+  "kind": "photo",
+  "w": 1080,
+  "h": 1080,
+  "color": "#c4c4c8"
+ },
+ "prod-casray-watch": {
+  "kind": "photo",
+  "w": 1080,
+  "h": 1080,
+  "color": "#eeeee6"
+ },
+ "prod-kamstka": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#cfcbc5"
+ },
+ "prod-mandala": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#a5a19b"
+ },
+ "prod-candy-sugar": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#e1e8e5"
+ },
+ "prod-bazil": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#fbfaf8"
+ },
+ "prod-ibraq-fire": {
+  "kind": "video",
+  "w": 576,
+  "h": 1024,
+  "color": "#8e658b",
+  "dur": 43.2,
+  "flips": 3
+ },
+ "prod-ibraq-moon": {
+  "kind": "video",
+  "w": 576,
+  "h": 1024,
+  "color": "#292653",
+  "dur": 41.8,
+  "flips": 3
+ },
+ "prod-oud-reel": {
+  "kind": "video",
+  "w": 576,
+  "h": 1024,
+  "color": "#957679",
+  "dur": 45.7,
+  "flips": 3
+ },
+ "prod-ladun-film": {
+  "kind": "video",
+  "w": 1080,
+  "h": 1920,
+  "color": "#a79786",
+  "dur": 20.0,
+  "flips": 3
+ },
+ "prod-lafeminite": {
+  "kind": "video",
+  "w": 1080,
+  "h": 1920,
+  "color": "#939289",
+  "dur": 20.6,
+  "flips": 3
+ },
+ "prod-lafeminite-lab": {
+  "kind": "video",
+  "w": 1080,
+  "h": 1920,
+  "color": "#d4b9b4",
+  "dur": 27.3,
+  "flips": 3
+ },
+ "estate-bluehour": {
+  "kind": "photo",
+  "w": 6720,
+  "h": 4480,
+  "color": "#495460"
+ },
+ "estate-night-facade": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 3944,
+  "color": "#3a322d"
+ },
+ "estate-aerial": {
+  "kind": "photo",
+  "w": 4032,
+  "h": 2268,
+  "color": "#716e66"
+ },
+ "estate-stairs": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 3944,
+  "color": "#a88c76"
+ },
+ "estate-marble-majlis": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 4672,
+  "color": "#af9881"
+ },
+ "estate-day-facade": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 3944,
+  "color": "#969ba1"
+ },
+ "estate-sales-center": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 4672,
+  "color": "#a1998a"
+ },
+ "estate-pool": {
+  "kind": "photo",
+  "w": 7008,
+  "h": 4672,
+  "color": "#a69b88"
+ },
+ "estate-tower-model": {
+  "kind": "video",
+  "w": 3840,
+  "h": 2160,
+  "color": "#71825e",
+  "dur": 30.0,
+  "flips": 3
+ },
+ "estate-villa-model": {
+  "kind": "video",
+  "w": 3840,
+  "h": 2160,
+  "color": "#908a70",
+  "dur": 30.0,
+  "flips": 3
+ },
+ "estate-compound": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#84806b",
+  "dur": 53.7,
+  "flips": 3
+ },
+ "estate-resort": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#3d3b32",
+  "dur": 115.0,
+  "flips": 3
+ },
+ "estate-amenities": {
+  "kind": "video",
+  "w": 1280,
+  "h": 720,
+  "color": "#524030",
+  "dur": 146.0,
+  "flips": 3
+ },
+ "ev-blackhat": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#4c6484",
+  "dur": 169.5,
+  "flips": 3
+ },
+ "ev-investment": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#6c7f8e",
+  "dur": 72.8,
+  "flips": 3
+ },
+ "ev-biban-nal": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#917471",
+  "dur": 147.7,
+  "flips": 3
+ },
+ "ev-nemran": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#5b469c",
+  "dur": 78.8,
+  "flips": 3
+ },
+ "ev-dazn": {
+  "kind": "video",
+  "w": 1280,
+  "h": 720,
+  "color": "#7f828b",
+  "dur": 237.0,
+  "flips": 3
+ },
+ "ev-natural-life": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#606663",
+  "dur": 108.9,
+  "flips": 3
+ },
+ "ev-outlet": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#a5a190",
+  "dur": 54.3,
+  "flips": 3
+ },
+ "ev-customs-club": {
+  "kind": "video",
+  "w": 1920,
+  "h": 1080,
+  "color": "#6b5e44",
+  "dur": 87.1,
+  "flips": 3
+ },
+ "ppl-desert-jump": {
+  "kind": "photo",
+  "w": 1284,
+  "h": 1169,
+  "color": "#907073"
+ },
+ "ppl-burqa": {
+  "kind": "photo",
+  "w": 2723,
+  "h": 1121,
+  "color": "#62554d"
+ },
+ "ppl-ithra": {
+  "kind": "photo",
+  "w": 2268,
+  "h": 4032,
+  "color": "#4a433c"
+ },
+ "ppl-rugs": {
+  "kind": "photo",
+  "w": 698,
+  "h": 1370,
+  "color": "#5f3b32"
+ },
+ "ppl-red-tea": {
+  "kind": "photo",
+  "w": 736,
+  "h": 920,
+  "color": "#5d2b21"
+ },
+ "ppl-haram-lantern": {
+  "kind": "photo",
+  "w": 2268,
+  "h": 4032,
+  "color": "#2e3725"
+ },
+ "ppl-green-dome": {
+  "kind": "photo",
+  "w": 720,
+  "h": 1280,
+  "color": "#5095b5"
+ },
+ "ppl-stone-door": {
+  "kind": "photo",
+  "w": 2219,
+  "h": 3945,
+  "color": "#696243"
+ },
+ "ppl-towers": {
+  "kind": "photo",
+  "w": 2268,
+  "h": 4281,
+  "color": "#7d8081"
+ },
+ "ppl-embrace": {
+  "kind": "photo",
+  "w": 1992,
+  "h": 3542,
+  "color": "#caa78c"
+ },
+ "ppl-bisht": {
+  "kind": "photo",
+  "w": 1860,
+  "h": 4025,
+  "color": "#7b736e"
+ },
+ "ppl-desert-night": {
+  "kind": "video",
+  "w": 1080,
+  "h": 1920,
+  "color": "#3e2a1e",
+  "dur": 24.8,
+  "flips": 3
+ }
+}
