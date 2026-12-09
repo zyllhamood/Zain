@@ -1,0 +1,3 @@
+- [Design workflow rules](design-workflow-rules.md) — per-section ideation, Chakra-only + motion libs, Arabic summary at end
+- [Chakra v2 RTL logical props](chakra-v2-rtl-logical-props.md) — ps/pe/insetInlineStart resolve LTR in RTL pages; framer-motion now 14
+- [Portfolio media pipeline](portfolio-media-pipeline.md) — works.js + public/media from /Works originals; static site, Drive links, HEIC gotchas
